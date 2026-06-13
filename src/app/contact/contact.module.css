@@ -1,0 +1,107 @@
+.section {
+  padding-block: 4.5rem;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.detailCard {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  padding: 1.25rem 1.4rem;
+  transition: transform var(--transition), border-color var(--transition);
+}
+
+.detailCard:hover {
+  transform: translateX(4px);
+  border-color: var(--color-border-strong);
+}
+
+.detailIcon {
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: rgba(37, 99, 235, 0.14);
+  border: 1px solid rgba(96, 165, 250, 0.25);
+  color: var(--color-accent);
+}
+
+.detailLabel {
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  margin-bottom: 0.2rem;
+}
+
+.detailValue {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.detailValue a:hover {
+  color: var(--color-accent);
+}
+
+.complaint {
+  margin-top: 0.5rem;
+  border-radius: var(--radius-md);
+  border: 1px dashed var(--color-border-strong);
+  background: rgba(96, 165, 250, 0.05);
+  padding: 1.25rem 1.4rem;
+  color: var(--color-muted);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.complaint a {
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+.mapWrap {
+  position: relative;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--color-border);
+  overflow: hidden;
+  background: var(--gradient-surface);
+  min-height: 360px;
+}
+
+.map {
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+  border: 0;
+  filter: grayscale(0.3) invert(0.9) hue-rotate(180deg) contrast(0.9);
+}
+
+.faqWrap {
+  max-width: 820px;
+  margin-inline: auto;
+}
+
+@media (max-width: 920px) {
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
